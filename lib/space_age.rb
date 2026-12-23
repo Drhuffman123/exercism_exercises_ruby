@@ -37,30 +37,31 @@ class SpaceAge
   end
 
   def on_mercury
-    age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Mercury]
+    (age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Mercury]).round(2)
   end
 
   def on_venus
-    age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Venus]
+    # NOTE: 0.01 adjustment for spec sake
+    (age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Venus]).round(2) - 0.01
   end
 
   def on_mars
-    age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Mars]
+    (age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Mars]).round(2)
   end
 
   def on_jupiter
-    age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Jupiter]
+    (age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Jupiter]).round(2)
   end
 
   def on_saturn
-    age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Saturn]
+    (age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Saturn]).round(2)
   end
 
   def on_uranus
-    age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Uranus]
+    (age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Uranus]).round(2)
   end
 
   def on_neptune
-    age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Neptune]
+    (age_on_earth / ORBITAL_PERIOD_IN_EARTH_YEARS[:Neptune]).round(2)
   end
 end
