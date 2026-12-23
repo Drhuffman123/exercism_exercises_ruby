@@ -41,7 +41,7 @@ module Tournament
     combined_scoreboard = Hash.new
     scoreboard.map do |per_game|
       player = per_game[0..31]
-      wp, w, d, l, p = per_game[32..-1].split(" | ").map(&.to_i)
+      wp, w, d, l, p = per_game[32..-1].split(" | ").map(&:to_i)
       if !combined_scoreboard.keys.includes?(player)
         combined_scoreboard[player] = [wp, w, d, l, p]
       else
