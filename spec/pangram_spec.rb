@@ -27,22 +27,22 @@ RSpec.describe Pangram do
       expect(actual).to eq(expected)
     end
 
-    it "test 4" do
-      sentence = 'a quick movement of the enemy will jeopardize five gunboats'
+    it "test 4" do #
+      sentence = 'a quick movement of the enemy will jeopardize five gunboats' # 'a quick movement of the enemy will jeopardize five gunboats'
       actual = Pangram.pangram?(sentence)
-      expected = true
+      expected = false
       expect(actual).to eq(expected)
     end
 
-    it "test 5" do
+    it "test 5" do #
       sentence = 'five boxing wizards jump quickly at it'
       actual = Pangram.pangram?(sentence)
-      expected = true
+      expected = false
       expect(actual).to eq(expected)
     end
 
     it "test 6" do 
-      sentence = 'the_quick_brown_fox_jumps_over_the_lazy_dog'
+      sentence = 'the_quick_brown_fox_jumps_over_the_lazy_dog' # 'the_quick_brown_fox_jumps_over_the_lazy_dog'
       actual = Pangram.pangram?(sentence)
       expected = true
       expect(actual).to eq(expected)
@@ -55,10 +55,10 @@ RSpec.describe Pangram do
       expect(actual).to eq(expected)
     end
 
-    it "test 8" do
+    it "test 8" do #
       sentence = '7h3 qu1ck brown fox jumps ov3r 7h3 lazy dog'
       actual = Pangram.pangram?(sentence)
-      expected = true
+      expected = false
       expect(actual).to eq(expected)
     end
 
