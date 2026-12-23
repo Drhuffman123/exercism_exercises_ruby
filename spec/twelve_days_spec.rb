@@ -7,6 +7,7 @@ RSpec.describe TwelveDays do
       song_file = File.expand_path('song.txt', __dir__)
       expected = IO.read(song_file)
       # assert_equal expected, TwelveDays.song
+      # print TwelveDays.song
       expect(TwelveDays.song).to eq expected
     end
   end
