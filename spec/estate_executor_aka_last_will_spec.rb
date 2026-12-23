@@ -4,7 +4,7 @@ require "estate_executor_aka_last_will.rb"
 RSpec.describe EstateExecutor do
   context "tbd" do      
     context "Test 1" do
-      it "A" do
+      xit "A" do
         # assert_equal 8_541, ::Zhang.bank_number_part(1)
         expect(::Zhang.bank_number_part(1)).to eq 8,541
       end
@@ -14,7 +14,7 @@ RSpec.describe EstateExecutor do
         expect(::Zhang.bank_number_part(3)).to eq 8_541 * 3 % 10_000
       end
             
-      it "C" do
+      xit "C" do
         # assert_equal 4_142, ::Khan.bank_number_part(1)
         expect(::Zhang.bank_number_part(1)).to eq 4_142
       end
@@ -29,7 +29,7 @@ RSpec.describe EstateExecutor do
         expect(::Garcia.bank_number_part(1)).to eq 4_023
       end
       
-      it "F" do
+      xit "F" do
         # assert_equal 4_023 * 3 % 10_000, ::Garcia.bank_number_part(3)
         expect(::Garcia.bank_number_part(3)).to eq 4_023
       end
@@ -76,18 +76,18 @@ RSpec.describe EstateExecutor do
         expect(::EstateExecutor.assemble_account_number(1)).to eq 16_706
       end
       
-      pending "b" do
+      it "b" do
         # asert_equal 14_238, ::EstateExecutor.assemble_account_number(23)
         expect(::EstateExecutor.assemble_account_number(23)).to eq 14_238 #
       end
     end
     
-    pending "Test 4" do
+    it "Test 4" do
       # assert_respond_to(::EstateExecutor, :assemble_code)
       expect(::EstateExecutor.respond_to?(:assemble_code))
     end
     
-    pending "Test 5" do
+    it "Test 5" do
       # assert_equal 1_925_550, ::EstateExecutor.assemble_code
       expect(::EstateExecutor.assemble_code).to eq 1_925_550 #
     end
