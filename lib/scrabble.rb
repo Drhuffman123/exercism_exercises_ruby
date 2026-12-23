@@ -6,32 +6,25 @@ To get started with TDD, see the `README.md` file in your
 `ruby/scrabble-score` directory.
 =end
 class Scrabble
-  attr_accessor :word, :score
-  
-  def initialize(word)
-    @word = word
-    @score = 0
-  end
-  
-  def score # (word)
-    @score = 0
+  def self.score(word)
+    score = 0
     word.upcase.each_char do |char|
       if "QZ".include?(char)
-        @score += 10
+        score += 10
       elsif "JX".include?(char)
-        @score += 8
+        score += 8
       elsif "K".include?(char)
-        @score += 5
+        score += 5
       elsif "FHVWY".include?(char)
-        @score += 4
+        score += 4
       elsif "BCMP".include?(char)
-        @score += 3
+        score += 3
       elsif "DG".include?(char)
-        @score += 2
+        score += 2
       else
-        @score += 1
+        score += 1
       end
     end
-    @score
+    score
   end
 end
