@@ -1,7 +1,7 @@
 require "rspec"
-require "scrabble.cr"
+require "scrabble.rb"
 
-Rspec.describe Scrabble do
+RSpec.describe Scrabble do
   it "lowercase letter" do
     Scrabble.score("a").should eq(1)
   end

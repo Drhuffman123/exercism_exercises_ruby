@@ -1,7 +1,7 @@
 require "rspec"
 require "reverser.rb"
 
-Rspec.describe Reverser do
+RSpec.describe Reverser do
   context "value" do
     it "Test 1" do
       actual = Reverser.reverse("")

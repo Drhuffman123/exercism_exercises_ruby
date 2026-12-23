@@ -1,7 +1,7 @@
 require "rspec"
 require "estate_executor_aka_last_will.rb"
 
-Rspec.describe EstateExecutor do
+RSpec.describe EstateExecutor do
   context "tbd" do      
     context "Test 1" do
       it "A" do

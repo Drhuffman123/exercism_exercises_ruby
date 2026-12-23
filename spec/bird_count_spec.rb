@@ -25,12 +25,12 @@ RSpec.describe BirdCount do
   context "total" do      
     it "Test 4" do
       # assert_equal 2, BirdCount.new([0, 0, 1, 0, 0, 1, 0]).total
-      expect(BirdCount.new([0, 0, 1, 0, 0, 1, 0])).total).to be 2
+      expect(BirdCount.new([0, 0, 1, 0, 0, 1, 0]).total).to eq 2
     end    
 
     it "Test 5" do
       # assert_equal 65, BirdCount.new([5, 9, 12, 6, 8, 8, 17]).total
-      expect(BirdCount.new([5, 9, 12, 6, 8, 8, 17])).total).to be 65
+      expect(BirdCount.new([5, 9, 12, 6, 8, 8, 17]).total).to be 65
     end    
   end
       

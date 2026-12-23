@@ -1,7 +1,7 @@
-require "spec"
-require_relative 'spiral_matrix'
+require "rspec"
+require 'spiral_matrix'
 
-Rspec.describe SpiralMatrix do
+RSpec.describe SpiralMatrix do
   context "Task 1" do
     it "Test 1" do
       # skip

@@ -1,9 +1,9 @@
-require "spec"
+require "rspec"
 require "space_age.rb"
 
 # copy of my Crystal-lang spec:
 
-Rspec.describe SpaceAge do
+RSpec.describe SpaceAge do
   context "Task 1" do
     it "Test 1" do
       actual = SpaceAge.new(1_000_000_000).on_earth

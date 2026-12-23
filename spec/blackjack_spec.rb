@@ -1,7 +1,7 @@
-require "spec"
-require "../src/blackjack.cr"
+require "rspec"
+require "blackjack.rb"
 
-describe Blackjack do
+RSpec.describe Blackjack do
   context "parse_card" do
     it "test 1" do
       # assert_equal 11, Blackjack.parse_card("ace")
@@ -126,7 +126,7 @@ describe Blackjack do
       end
     end
     
-    context "blackjack"
+    context "blackjack" do
       it "test 24" do
         # assert_equal "blackjack", Blackjack.card_range("ace", "ten")
         expect(Blackjack.card_range("ace", "ten")).to eq "blackjack"
@@ -135,14 +135,14 @@ describe Blackjack do
   end
   
   context "first_turn" do
-    context "P"
+    context "P" do
       it "test 25" do
         # assert_equal "P", Blackjack.first_turn("ace", "ace", "ace")
         expect(Blackjack.card_range("ace", "ace", "ace")).to eq "P"
       end
     end
 
-    context "S"
+    context "S" do
       it "test 26" do
         # assert_equal "S", Blackjack.first_turn("jack", "jack", "ace")
         expect(Blackjack.card_range("jack", "jack", "ace")).to eq "S"
@@ -210,7 +210,7 @@ describe Blackjack do
     end
     
     
-    context "H"
+    context "H" do
       it "test 28" do
         # assert_equal "H", Blackjack.first_turn("two", "two", "ace")
         expect(Blackjack.card_range("two", "two", "ace")).to eq "H"
@@ -302,7 +302,6 @@ describe Blackjack do
         # assert_equal "W", Blackjack.first_turn("ace", "king", "nine")
         expect(Blackjack.card_range("ace", "king", "nine")).to eq "W"
       end
-    end
-  
+    end  
   end
 end

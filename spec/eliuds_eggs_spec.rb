@@ -1,9 +1,9 @@
-require "spec"
+require "rspec"
 require "eliuds_eggs.rb"
 
 # copy of my Crystal-lang spec:
 
-Rspec.describe EliudsEggs do
+RSpec.describe EliudsEggs do
   it "Test 1 : 0 eggs" do
     # assert_equal 0, EliudsEggs.egg_count(0)
     expect(EliudsEggs.egg_count(0)).to eq 0

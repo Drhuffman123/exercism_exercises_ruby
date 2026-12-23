@@ -1,4 +1,4 @@
-module Port
+module PortPalermo
   IDENTIFIER = :PALE
   
   def self.get_identifier(city)

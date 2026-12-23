@@ -1,9 +1,9 @@
-require "spec"
+require "rspec"
 require "acronym"
 
 # copy of my Crystal-lang spec:
 
-Rspec.describe Acronym do
+RSpec.describe Acronym do
   context "Task 1" do
     it "Test 1" do
       # assert_equal 'PNG', Acronym.abbreviate('Portable Network Graphics')

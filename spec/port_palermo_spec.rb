@@ -1,7 +1,7 @@
 require "rspec"
 require "port_palermo.rb"
 
-Rspec.describe PortPalermo do
+RSpec.describe PortPalermo do
   context "IDENTIFIER" do      
     it "Test 1" do
       # assert_equal :PALE, Port::IDENTIFIER

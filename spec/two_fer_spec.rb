@@ -1,7 +1,7 @@
 require "rspec"
 require "two_fer"
 
-Rspec.describe do
+RSpec.describe do
   context "two_fer" do
     it "Test 1" do
       actual = TwoFer.two_fer

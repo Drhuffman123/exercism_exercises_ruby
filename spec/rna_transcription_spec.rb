@@ -1,7 +1,7 @@
 require "rspec"
 require "rna_transcription"
 
-Rspec.describe RnaTranscription::Complement do
+RSpec.describe RnaTranscription::Complement do
   context "value" do
     it "Test 1" do
       actual = RnaTranscription::Complement.of_dna('')

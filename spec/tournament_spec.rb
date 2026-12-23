@@ -1,9 +1,9 @@
-require "spec"
-require "../src/tournament.cr"
+require "rspec"
+require "tournament"
 
-describe "Tournament" do
+RSpec.describe "Tournament" do
   it "just the header if no input" do
-    Tournament.tally([] of String).should eq([
+    Tournament.tally(Array[]).should eq([
 
       "Team                           | MP |  W |  D |  L |  P",
 
