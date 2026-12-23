@@ -25,21 +25,21 @@ RSpec.describe RnaTranscription::Complement do
     end
 
     it "Test 4" do
-      actual = Complement.of_dna('T')
+      actual = RnaTranscription::Complement.of_dna('T')
       expected = 'A'
       # assert_equal expected, actual
       expect(actual).to eq expected
     end
 
     it "Test 5" do
-      actual = Complement.of_dna('A')
+      actual = RnaTranscription::Complement.of_dna('A')
       expected = 'U'
       # assert_equal expected, actual
       expect(actual).to eq expected
     end
 
     it "Test 6" do
-      actual = Complement.of_dna('ACGTGGTCTTAA')
+      actual = RnaTranscription::Complement.of_dna('ACGTGGTCTTAA')
       expected = 'UGCACCAGAAUU'
       # assert_equal expected, actual
       expect(actual).to eq expected
