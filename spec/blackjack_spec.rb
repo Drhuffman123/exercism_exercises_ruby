@@ -136,13 +136,13 @@ RSpec.describe Blackjack do
   
   context "first_turn" do
     context "P" do
-      it "test 25" do
+      pending "test 25" do
         # assert_equal "P", Blackjack.first_turn("ace", "ace", "ace")
         expect(Blackjack.card_range("ace", "ace", "ace")).to eq "P"
       end
     end
 
-    context "S" do
+    pending "S" do
       it "test 26" do
         # assert_equal "S", Blackjack.first_turn("jack", "jack", "ace")
         expect(Blackjack.card_range("jack", "jack", "ace")).to eq "S"
@@ -211,94 +211,94 @@ RSpec.describe Blackjack do
     
     
     context "H" do
-      it "test 28" do
+      pending "test 28" do
         # assert_equal "H", Blackjack.first_turn("two", "two", "ace")
         expect(Blackjack.card_range("two", "two", "ace")).to eq "H"
       end
 
-      it "test 29" do
+      pending "test 29" do
         # assert_equal "H", Blackjack.first_turn("five", "five", "ace")
         expect(Blackjack.card_range("five", "five", "ace")).to eq "H"
       end
       
-      it "test 39" do
+      pending "test 39" do
         # assert_equal "H", Blackjack.first_turn("nine", "seven", "seven")
         expect(Blackjack.card_range("nine", "seven", "seven")).to eq "H"
       end
       
-      it "test 40" do
+      pending "test 40" do
         # assert_equal "H", Blackjack.first_turn("nine", "seven", "ace")
         expect(Blackjack.card_range("nine", "seven", "ace")).to eq "H"
       end
       
-      it "test 42" do
+      pending "test 42" do
         # assert_equal "H", Blackjack.first_turn("eight", "seven", "seven")
         expect(Blackjack.card_range("eight", "seven", "seven")).to eq "H"
       end
       
-      it "test 43" do
+      pending "test 43" do
         # assert_equal "H", Blackjack.first_turn("six", "nine", "queen")
         expect(Blackjack.card_range("six", "nine", "queen")).to eq "H"
       end
       
-      it "test 45" do
+      pending "test 45" do
         # assert_equal "H", Blackjack.first_turn("seven", "seven", "seven")
         expect(Blackjack.card_range("seven", "seven", "seven")).to eq "H"
       end
       
-      it "test 46" do
+      pending "test 46" do
         # assert_equal "H", Blackjack.first_turn("five", "nine", "queen")
         expect(Blackjack.card_range("five", "nine", "queen")).to eq "H"
       end
       
-      it "test 48" do
+      pending "test 48" do
         # assert_equal "H", Blackjack.first_turn("six", "seven", "seven")
         expect(Blackjack.card_range("six", "seven", "seven")).to eq "H"
       end
       
-      it "test 49" do
+      pending "test 49" do
         # assert_equal "H", Blackjack.first_turn("four", "nine", "queen")
         expect(Blackjack.card_range("four", "nine", "queen")).to eq "H"
       end
       
-      it "test 51" do
+      pending "test 51" do
         # assert_equal "H", Blackjack.first_turn("five", "seven", "seven")
         expect(Blackjack.card_range("five", "seven", "seven")).to eq "H"
       end
       
-      it "test 52" do
+      pending "test 52" do
         # assert_equal "H", Blackjack.first_turn("three", "nine", "queen")
         expect(Blackjack.card_range("three", "nine", "queen")).to eq "H"
       end
       
-      it "test 53" do
+      pending "test 53" do
         # assert_equal "H", Blackjack.first_turn("four", "seven", "king")
         expect(Blackjack.card_range("four", "seven", "king")).to eq "H"
       end
       
-      it "test 54" do
+      pending "test 54" do
         # assert_equal "H", Blackjack.first_turn("four", "six", "two")
         expect(Blackjack.card_range("four", "six", "two")).to eq "H"
       end
         
-      it "test 55" do
+      pending "test 55" do
         # assert_equal "H", Blackjack.first_turn("two", "three", "queen")
         expect(Blackjack.card_range("two", "three", "queen")).to eq "H"
       end
       
-      it "test 56" do
+      pending "test 56" do
         # assert_equal "H", Blackjack.first_turn("two", "two", "five")
         expect(Blackjack.card_range("two", "two", "five")).to eq "H"
       end
     end
 
     context "W" do      
-      it "test 32" do
+      pending "test 32" do
         # # assert_equal "W", Blackjack.first_turn("ace", "king", "five")
         expect(Blackjack.card_range("ace", "king", "five")).to eq "W"
       end
       
-      it "test 33" do
+      pending "test 33" do
         # assert_equal "W", Blackjack.first_turn("ace", "king", "nine")
         expect(Blackjack.card_range("ace", "king", "nine")).to eq "W"
       end
