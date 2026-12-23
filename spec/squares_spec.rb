@@ -30,13 +30,13 @@ RSpec.describe Squares do
     end
     
     it "Test 5" do
-      actual = Squares.new(1).sum_of_squares
+      actual = Squares.new(5).sum_of_squares
       expected = 55
       expect(actual).to eq expected
     end
     
     it "Test 6" do
-      actual = Squares.new(1).sum_of_squares
+      actual = Squares.new(100).sum_of_squares
       expected = 338_350
       expect(actual).to eq expected
     end
@@ -51,13 +51,13 @@ RSpec.describe Squares do
     end
     
     it "Test 8" do
-      actual = Squares.new(1).difference
+      actual = Squares.new(5).difference
       expected = 170
       expect(actual).to eq expected
     end
     
     it "Test 9" do
-      actual = Squares.new(1).difference
+      actual = Squares.new(100).difference
       expected = 25_164_150
       expect(actual).to eq expected
     end
