@@ -1,7 +1,7 @@
 require "rspec"
 require "resistor_color"
 
-Rspec.describe ResistorColor do
+RSpec.describe ResistorColor do
   context "value" do
     it "Test 1" do
       actual = ResistorColor.color_code('black')

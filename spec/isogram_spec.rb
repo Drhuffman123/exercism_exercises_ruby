@@ -1,9 +1,9 @@
-require "spec"
+require "rspec"
 require "isogram.rb"
 
 # ported of my Crystal-lang spec:
 
-Rspec.describe "Isogram" do
+RSpec.describe "Isogram" do
   context "true" do
     it "empty string" do
       Isogram.isogram?("").should eq(true)

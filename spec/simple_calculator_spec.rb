@@ -1,10 +1,8 @@
 # require "minitest/autorun"
 require "rspec"
-require "attendee" # This should be renamed to "simple_calculator". Come on Github! Get your github actions to property flag failing specs!
+require "simple_calculator" # This should be renamed to "simple_calculator". Come on Github! Get your github actions to property flag failing specs!
 
 RSpec.describe SimpleCalculator do
-  # THIS SHOULD NOT HAVE PASSED the spec tests! Comeon Github! I just copied another spec file and renamed it; I didn't even update the contents to use the correct class.  :(
-  
   context "calculate" do
     it "Test 1" do
       # assert_equal '22 + 25 = 47', SimpleCalculator.calculate(22, 25, '+')
@@ -13,7 +11,7 @@ RSpec.describe SimpleCalculator do
     
     it "Test 2" do
       # assert_equal '3 * 21 = 63', SimpleCalculator.calculate(3, 21, '*')
-      expect(SimpleCalculator.calculate(3, 21, '*')).to eq '3 * 21 = 63',
+      expect(SimpleCalculator.calculate(3, 21, '*')).to eq '3 * 21 = 63'
     end
 
     it "Test 3" do

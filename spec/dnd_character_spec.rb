@@ -10,12 +10,12 @@ module Helpers
   end
 end
 
-Rspec.describe DndCharacter do
+RSpec.describe DndCharacter do
   include Helpers
   context 'test_ability_modifier_for_score' do
     it '3_is__4' do
       # assert_equal(-4, DndCharacter.modifier(3))
-      expect(DndCharacter.modifier(3)).to be -4
+      expect(DndCharacter.modifier(3)).to eq -4
     end
 
     it '4_is__3' do

@@ -1,8 +1,8 @@
 # high_scores_spec.rb
-require "spec"
+require "rspec"
 require "high_scores"
 
-Rspec.describe HighScores do
+RSpec.describe HighScores do
   context "scores.. init" do
     it "Test 1" do
       scores = [30, 50, 20, 70]
@@ -27,7 +27,7 @@ Rspec.describe HighScores do
     end
   end
 
-  context "personal_top_three"
+  context "personal_top_three" do
     it "Test 4" do
       scores = [10, 30, 90, 30, 100, 20, 10, 0, 30, 40, 40, 70, 70]
       # assert_equal [100, 90, 70], HighScores.new(scores).personal_top_three

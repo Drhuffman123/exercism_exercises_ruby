@@ -1,9 +1,9 @@
-require "spec"
+require "rspec"
 require "pangram.rb"
 
 # copy of my Crystal-lang spec:
 
-Rspec.describe Pangram do
+RSpec.describe Pangram do
   context "Task 1" do
     it "Test 1" do
       sentence = ''

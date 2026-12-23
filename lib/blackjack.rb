@@ -1,4 +1,4 @@
-module Blackjack
+class Blackjack
   def self.parse_card_lows(card)
     if card == "two"
       2
