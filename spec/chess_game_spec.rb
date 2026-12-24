@@ -37,7 +37,7 @@ RSpec.describe Chess do
     
     it "Test 7" do
       # refute Chess.valid_square?(0, 'A')
-      expect(Chess.valid_square?(0, 'A')).to false
+      expect(Chess.valid_square?(0, 'A')).to eq false
     end
   end
 

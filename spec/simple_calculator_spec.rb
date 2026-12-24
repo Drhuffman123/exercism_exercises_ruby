@@ -26,27 +26,42 @@ RSpec.describe SimpleCalculator do
 
     it "Test 5" do
       # assert_raises(ArgumentError) { SimpleCalculator.calculate('1', 2, '+') }
-      expect(SimpleCalculator.calculate('1', 2, '+')).to raise_expecation ArgumentError
+      # expect(SimpleCalculator.calculate('1', 2, '+')).to raise_error(ArgumentError)
+      expect {
+        SimpleCalculator.calculate('1', 2, '+')
+      }.to raise_error(ArgumentError)
     end
 
     it "Test 6" do
       # assert_raises(ArgumentError) { SimpleCalculator.calculate(1, '2', '+') }
-      expect(SimpleCalculator.calculate(1, '2', '+')).to raise_expecation ArgumentError
+      # expect(SimpleCalculator.calculate(1, '2', '+')).to raise_expecation ArgumentError+
+      expect {
+        SimpleCalculator.calculate(1, '2', '+')
+      }.to raise_error(ArgumentError)
     end
 
     it "Test 7" do
       # assert_raises(SimpleCalculator::UnsupportedOperation) { SimpleCalculator.calculate(1, 2, '**') }
-      expect(SimpleCalculator.calculate(1, 2, '**')).to raise_expecation SimpleCalculator::UnsupportedOperation
+      # expect(SimpleCalculator.calculate(1, 2, '**')).to raise_expecation SimpleCalculator::UnsupportedOperation
+      expect {
+        SimpleCalculator.calculate(1, 2, '**')
+      }.to raise_error(SimpleCalculator::UnsupportedOperation)
     end
 
     it "Test 8" do
       # assert_raises(SimpleCalculator::UnsupportedOperation) { SimpleCalculator.calculate(1, 2, nil) }
-      expect(SimpleCalculator.calculate(1, 2, nil)).to raise_expecation SimpleCalculator::UnsupportedOperation
+      # expect(SimpleCalculator.calculate(1, 2, nil)).to raise_expecation SimpleCalculator::UnsupportedOperation
+      expect {
+        SimpleCalculator.calculate(1, 2, nil)
+      }.to raise_error(SimpleCalculator::UnsupportedOperation)
     end
 
     it "Test 9" do
       # assert_raises(SimpleCalculator::UnsupportedOperation) { SimpleCalculator.calculate(1, 2, '') }
-      expect(SimpleCalculator.calculate(1, 2, '')).to raise_expecation SimpleCalculator::UnsupportedOperation
+      # expect(SimpleCalculator.calculate(1, 2, '')).to raise_expecation SimpleCalculator::UnsupportedOperation
+      expect {
+        SimpleCalculator.calculate(1, 2, '')
+      }.to raise_error(SimpleCalculator::UnsupportedOperation)
     end
 
   end

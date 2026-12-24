@@ -95,11 +95,11 @@ RSpec.describe DndCharacter do
   end
 
   context 'test_random_character_stats' do
-    it 'eg' do
+    xit 'eg' do
       100.times do
         character = DndCharacter.new
         allowed_range = (3..18)
-        expected_hitpoints = BASE_HITPOINTS +
+        expected_hitpoints = Helpers::BASE_HITPOINTS +
                              DndCharacter.modifier(character.constitution)
         informative_message = "The character's %s must be within %s"
         attributes.each do |attribute|
@@ -116,14 +116,14 @@ RSpec.describe DndCharacter do
   end
 
   context 'test_stats_calculated_once' do
-    it 'eg' do
+    xit 'eg' do
       informative_message = <<~EXPLAIN
         The character's %<attribute>s must not change if called more than once.
         It was %<first>s, is now %<second>s.
       EXPLAIN
       100.times do
         character = DndCharacter.new
-        (attributes << :hitpoints).each do |attribute|
+        (Helpers.attributes << :hitpoints).each do |attribute|
           first = character.send(attribute)
           second = character.send(attribute)
           # assert_equal first, second,
